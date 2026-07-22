@@ -1,0 +1,136 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    line-height: 1.6;
+    color: #222;
+    background: #f4f7fb;
+}
+
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1rem;
+    box-sizing: border-box;
+}
+
+.form-card,
+.dashboard-card {
+    width: 100%;
+    max-width: 640px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+    padding: 2rem;
+}
+
+h1 {
+    color: #0f4c81;
+    margin-top: 0;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 0.7rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+button {
+    margin-top: 0.5rem;
+    padding: 0.8rem 1.2rem;
+    border: none;
+    border-radius: 8px;
+    background: #0f4c81;
+    color: #fff;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0b365d;
+}
+
+.message {
+    padding: 0.9rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+}
+
+.message.success {
+    background: #e8f7ee;
+    color: #1f6f3b;
+    border: 1px solid #b3e4c5;
+}
+
+.message.error {
+    background: #fff3f3;
+    border: 1px solid #f5c2c7;
+    color: #842029;
+}
+
+.message ul {
+    margin: 0;
+    padding-left: 1.2rem;
+}
+
+.links,
+.top-nav {
+    margin-top: 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+nav a,
+.links a,
+.top-nav a {
+    color: #0f4c81;
+    text-decoration: none;
+}
+
+nav a:hover,
+.links a:hover,
+.top-nav a:hover {
+    text-decoration: underline;
+}
+
+.dashboard-info {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+.welcome {
+    font-size: 1.05rem;
+}
+
+@media (max-width: 600px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-card,
+    .dashboard-card {
+        padding: 1.5rem;
+    }
+}
